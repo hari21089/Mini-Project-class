@@ -1,0 +1,18 @@
+{
+  "files": {
+    "main.css": "/static/css/main.6fd544d1.css",
+    "main.js": "/static/js/main.6271f5c2.js",
+    "static/js/453.e138aa1e.chunk.js": "/static/js/453.e138aa1e.chunk.js",
+    "static/media/ologo.jpg": "/static/media/ologo.a359fbeba74e22911e07.jpg",
+    "static/media/oregister.jpg": "/static/media/oregister.2a5b26b77001e479bc51.jpg",
+    "static/media/logo.svg": "/static/media/logo.6ce24c58023cc2f8fd88fe9d219db6c6.svg",
+    "index.html": "/index.html",
+    "main.6fd544d1.css.map": "/static/css/main.6fd544d1.css.map",
+    "main.6271f5c2.js.map": "/static/js/main.6271f5c2.js.map",
+    "453.e138aa1e.chunk.js.map": "/static/js/453.e138aa1e.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.6fd544d1.css",
+    "static/js/main.6271f5c2.js"
+  ]
+}
